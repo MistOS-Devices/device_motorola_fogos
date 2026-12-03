@@ -10,3 +10,12 @@ ro.mot.build.customerid=global
 
 # SKU specific properties
 import /product/etc/props/hardware.sku.${ro.boot.hardware.sku}.prop
+
+# MistOS
+ro.mist.display=1600 x 720, 120 hz
+ro.mist.battery=5000mah
+ro.mist.soc=Qualcomm Snapdragon® 695
+ro.mist.camera=50MP + 2MP
+ro.mist.front=16MP
+ro.mist.platform=SM6375
+ro.mist.screen=6.5' IPS LCD

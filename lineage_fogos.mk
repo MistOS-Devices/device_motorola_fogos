@@ -26,3 +26,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="fogos_g-user 15 V1UGS35H.75-14-9-3-1-6 b3ca59-3bb3cb release-keys MV-186" \
     BuildFingerprint=motorola/fogos_g/fogos:15/V1UGS35H.75-14-9-3-1-6/b3ca59-3bb3cb:user/release-keys \
     DeviceProduct=fogos_g
+
+# MISTOS
+MIST_BUILD_TYPE := OFFICIAL
+MISTOS_MAINTAINER := 〲🌿𝚂𝚎𝚘𝙹𝚞𝚗𝙷𝚘𝚇🌿 ࿐
+TARGET_BOOT_ANIMATION_RES := 720
