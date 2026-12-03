@@ -6,45 +6,9 @@
     "branch": "lineage-24.0"
   },
   {
-    "repository": "JunHoX-Resources/proprietary_vendor_motorola_fogos",
-    "target_path": "vendor/motorola/fogos",
-    "remote": "github",
-    "branch": "lineage-24.0"
-  },
-  {
-    "repository": "JunHoX-Resources/proprietary_vendor_motorola_sm6375-common",
-    "target_path": "vendor/motorola/sm6375-common",
-    "remote": "github",
-    "branch": "lineage-24.0"
-  },
-  {
-    "repository": "JunHoX-Resources/android_kernel_motorola_sm6375",
-    "target_path": "kernel/motorola/sm6375",
-    "remote": "github",
-    "branch": "lineage-24.0"
-  },
-  {
-    "repository": "JunHoX-Resources/android_hardware_motorola",
-    "target_path": "hardware/motorola",
-    "remote": "github",
-    "branch": "lineage-24.0"
-  },
-  {
     "repository": "LineageOS/android_hardware_samsung_slsi_nfc",
     "target_path": "hardware/samsung_slsi/nfc",
     "remote": "github",
     "branch": "lineage-23.2"
-  },
-  {
-    "repository": "JunHoX-Resources/hardware_dolby",
-    "target_path": "hardware/dolby",
-    "remote": "github",
-    "branch": "lineage-24.0"
-  },
-  {
-    "repository": "JunHoX-Resources/vendor_lineage-priv_keys-template",
-    "target_path": "vendor/lineage-priv/keys",
-    "remote": "github",
-    "branch": "17"
   }
 ]
